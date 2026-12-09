@@ -5,23 +5,23 @@ class Castle < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/buntec/castle/releases/download/v0.7.0/castle-0.7.0-aarch64-apple-darwin.tar.gz"
-      sha256 "a434f357fbd5eb3033a3be306f91ce7f2b44df465f896145d2867b1d5f4e6a9b"
+      url "https://github.com/buntec/castle/releases/download/v0.8.0/castle-0.8.0-aarch64-apple-darwin.tar.gz"
+      sha256 "61f99708f3173af37d08b01d2ce0a26314dc354f6c36c8144163fc1aecc24244"
     end
     on_intel do
-      url "https://github.com/buntec/castle/releases/download/v0.7.0/castle-0.7.0-x86_64-apple-darwin.tar.gz"
-      sha256 "af4e7e8bb2137f87c5e2805e7966fd645e9515e6dabbc9112da6c0fc1af10425"
+      url "https://github.com/buntec/castle/releases/download/v0.8.0/castle-0.8.0-x86_64-apple-darwin.tar.gz"
+      sha256 "8bd85773833ef4233c93813bd97a187fc3faadf5dabdab74dc11c3d6680dcc57"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/buntec/castle/releases/download/v0.7.0/castle-0.7.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "f23443a28263fe069f8d041fc3acd7ffeb4049384c71f45e2ea7e4ca02a46e61"
+      url "https://github.com/buntec/castle/releases/download/v0.8.0/castle-0.8.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "9ab82c658309a11b088f49c2349fcd42b0a249784143e40523ae719bed3cb519"
     end
     on_intel do
-      url "https://github.com/buntec/castle/releases/download/v0.7.0/castle-0.7.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "aebbbc15a7dde83e62728d796eb90aec05ff03a4ac965b6842b81b171f412bfc"
+      url "https://github.com/buntec/castle/releases/download/v0.8.0/castle-0.8.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "9906a6b779913e9b107966a0d5a5e5023ff8178a491b251db604fb887f3d0694"
     end
   end
 
