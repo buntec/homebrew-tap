@@ -10,4 +10,4 @@ brew install buntec/tap/castle
 brew install buntec/tap/fft
 ```
 
-`Formula/castle.rb` is updated by castle's release workflow on each release.
+Each formula is updated by its project's release workflow on each release.
