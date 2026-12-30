@@ -1,7 +1,7 @@
 class Fft < Formula
   desc "Single-user feed reader"
   homepage "https://github.com/buntec/food-for-thought"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
@@ -9,22 +9,22 @@ class Fft < Formula
 
     on_arm do
       url "#{homepage}/releases/download/v#{version}/fft-v#{version}-macos-arm64.tar.gz"
-      sha256 "eee9c7f28fdda975eb2c4f211ba49027df53b4eb7865ec22128b9c24d63b4857"
+      sha256 "2358cdaebfda74d2e5acc65cad2453a8bdd12175df0de5fa10469d5371fda072"
     end
     on_intel do
       url "#{homepage}/releases/download/v#{version}/fft-v#{version}-macos-x86_64.tar.gz"
-      sha256 "67a6d1bb0973b2f1d8a89c88322506a182e1bd1e43235aaf9d43a2bf86d53322"
+      sha256 "6c83ffdcd3861d635516e3ed99cab6e722f57d05a9cc85df760ed662933e7da5"
     end
   end
 
   on_linux do
     on_arm do
       url "#{homepage}/releases/download/v#{version}/fft-v#{version}-linux-arm64.tar.gz"
-      sha256 "3c36a8fc0976cee405e292301297e41675d00f2cb860df1ebd418cc55afe57f9"
+      sha256 "e002eee9997c26c39c5155930260e398008056ffb5d699831918b6cf43b8225b"
     end
     on_intel do
       url "#{homepage}/releases/download/v#{version}/fft-v#{version}-linux-x86_64.tar.gz"
-      sha256 "44ef79708641452a9856fd5906e0141a43195e05d81efd24d4a61ffa0f6aa8e1"
+      sha256 "d56dc162d1d727be6798e82d6e9d09a22b15cf759e89de7c11e05895b3fb83ff"
     end
   end
 
